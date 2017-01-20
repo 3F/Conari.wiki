@@ -1,7 +1,7 @@
 
-# List of usage Conari engine
+# List of usage
 
-## Projects
+## Foundation for projects via Conari engine
 
 ### LunaRoad
 
@@ -19,6 +19,13 @@ LunaRoad represents flexible platform for work with Lua.
 
 [ [Home page](https://github.com/3F/N7z) ]
 
+## .NET Support for native projects via Conari engine
+
+### regXwild (C++)
+
+Fast and powerful wildcards ! `*,|,?,^,$,+,#,>` in addition to slow regex engine and more..
+
+[ [Home page](https://github.com/3F/regXwild) ]
 
 ## +
 
