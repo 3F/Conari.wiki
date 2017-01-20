@@ -1,0 +1,3 @@
+Welcome to the Conari wiki!
+
+*Feel free to improve any our pages. Click [Edit] button or Start [new here](https://github.com/3F/Conari/wiki/_new).*
