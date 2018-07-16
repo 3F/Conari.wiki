@@ -1,11 +1,15 @@
 
-# List of usage
+# List of real usage
 
-## Foundation for projects via Conari engine
+## +
+
+👓 [ **[Add new-known](https://github.com/3F/Conari/wiki/Projects/_edit)** ]
+
+## Projects that was based on Conari engine
 
 ### LunaRoad
 
-Lua C API for .NET 
+Lua C API for .NET
 
 LunaRoad represents flexible platform for work with Lua.
 
@@ -15,11 +19,11 @@ LunaRoad represents flexible platform for work with Lua.
 
 *Planned project.*
 
-7-Zip file archiver for .NET (C#) 
+7-Zip file archiver for .NET (C#)
 
 [ [Home page](https://github.com/3F/N7z) ]
 
-## .NET Support for native projects via Conari engine
+## .NET Support for native projects via Conari
 
 ### regXwild (C++)
 
@@ -27,6 +31,8 @@ Fast and powerful wildcards ! `*,|,?,^,$,+,#,>` in addition to slow regex engine
 
 [ [Home page](https://github.com/3F/regXwild) ]
 
-## +
+## Component use from Conari
 
-[Add new-known](https://github.com/3F/Conari/wiki/Projects/_edit)
+### .NET DllExport
+
+[ [Home page](https://github.com/3F/DllExport) ]

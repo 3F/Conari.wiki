@@ -5,21 +5,21 @@ Just include `Conari.dll` for your project, and look the following namespace:
 net.r_eg.Conari;
 ```
 
-Now you can flexibly work with any unmanaged code (Libraries, Executable Modules, other native and binary data).
+Now you can work flexibly with any unmanaged code (Libraries, Executable Modules, other native and binary data).
 
 
 ## Basic work
 
-**.dll / *.exe* 
+*.dll / .exe*
 
 ```csharp
 using(var l = new ConariL("regXwild.dll")) // Immediately load unmanaged regXwild.dll
 {
     // ... now we're ready for miracles
-    
+
     // `bool searchEssC(const TCHAR* data, const TCHAR* filter, bool ignoreCase);`
     bool result = l.DLR.searchEssC<bool>((WCharPtr)data, (WCharPtr)filter, false);
-    
+
     // ...
 }
 ```
@@ -54,7 +54,7 @@ using(var l = new ConariL("Library.dll", CallingConvention.StdCall))
     //...
     l.Mangling = true; // _get_SevenStdCall@0 <-> get_SevenStdCall
     l.Convention = CallingConvention.Cdecl; // the default convention for Conari as and for most C and C++ programs
-    l.Aliases["getFlag"] = l.Aliases["getD_True"]; // getFlag() -> getD_True() -> ... 
+    l.Aliases["getFlag"] = l.Aliases["getD_True"]; // getFlag() -> getD_True() -> ...
 }
 ```
 
@@ -167,17 +167,19 @@ dynamic idd = NativeData
                     .t<DWORD>("VirtualAddress") // idd.VirtualAddress
                     .t<DWORD>("Size")           // idd.Size
                     .Raw.Type;
-    
+
 if(idd.VirtualAddress < 1) {
-    // ... 
+    // ...
 }
 ```
 
 ## Other
 
+* [Examples](Examples)
+
 [Conari engine](https://github.com/3F/Conari) already contains many useful types & helpers for work with unmanaged data like UnmanagedStructure, UnmanagedString, CharPtr, WCharPtr, ... The additional events, PE32/PE32 features, powerful binding between C/C++ & C# and fully flexible raw access at all.
 
 * The details about it, you can find [here](https://github.com/3F/Conari/wiki/Features)
-* The list of projects that already uses Conari engine, [here](https://github.com/3F/Conari/wiki/Projects)
+* The list of projects that already uses Conari, [here](https://github.com/3F/Conari/wiki/Projects)
 
 If you don't know "what and how": see also available unit-tests for Conari engine, or [create issue](https://github.com/3F/Conari/issues/new) for any question.
